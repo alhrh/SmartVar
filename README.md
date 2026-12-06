@@ -10,7 +10,7 @@ SmartVar is a CCSW325 Software Construction research project on context-aware lo
 - `validate_builds.py` and `validate_batches.py` reproduce repository compilation checks.
 - `run.py`, `parallel_live.py`, and `recover_validation.py` handle response collection, validation, and recovery. `evaluate.py` generates tables and charts. `finalize_live.py` requires all 600 strategy records before preparing the live research materials.
 
-Live experiment outputs, provider credentials, local checkouts, and compiled dependencies are excluded.
+The completed experiment records, evaluation metrics, and replication materials are available in the [submission folder](submission/README.md). The repository excludes provider credentials, local checkouts, and compiled dependencies.
 
 ## Setup
 
