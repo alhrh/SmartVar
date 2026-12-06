@@ -1,0 +1,150 @@
+\documentclass[sigconf,screen,nonacm]{acmart}
+\usepackage{booktabs}
+\settopmatter{printacmref=false}
+\begin{document}
+\title{Context-Aware Variable Name Recommendation in Java Using Large Language Models}
+\settopmatter{authorsperrow=2}
+\author{Omar Abdullilah Jadaa}
+\affiliation{\institution{Student ID: 2441135}\city{Jeddah}\country{Saudi Arabia}}
+\author{Mohammed Abdullilah Jadaa}
+\affiliation{\institution{Student ID: 2441127}\city{Jeddah}\country{Saudi Arabia}}
+\author{Yazeed Ibrahim Zbani}
+\affiliation{\institution{Student ID: 2441169}\city{Jeddah}\country{Saudi Arabia}}
+\author{Ahmed Omar Mishrai}
+\affiliation{\institution{Student ID: 2440925}\city{Jeddah}\country{Saudi Arabia}}
+\author{Hussam Abdullah Al-Zahrani}
+\affiliation{\institution{Student ID: 2440903}\city{Jeddah}\country{Saudi Arabia}}
+\renewcommand{\shortauthors}{Jadaa et al.}
+\begin{abstract}
+Meaningful variable names support program comprehension and maintenance. SmartVar investigates whether progressively expanding the context supplied to a large language model can balance naming quality, coverage, and inference cost. We construct a benchmark of 120 Java local variables from five pinned open-source repositories and compare three fixed context levels with an adaptive policy and an evidence-grounding ablation using Gemini 3.1 Flash-Lite. Candidate names undergo scope and compilation checks. The experimental design uses shared model responses to enable paired comparisons. Fixed C2 achieved the highest exact match (32.5\%), while C3 achieved the highest top-three accuracy (55.8\%) and subtoken F1 (52.9\%). Adaptive selection used 87.4\% fewer reported replay tokens than C3 but achieved only 14.2\% exact match. The results expose premature acceptance at minimal context and motivate better sufficiency calibration.
+\end{abstract}
+\keywords{Java, variable naming, large language models, adaptive context, rename refactoring}
+\maketitle
+\noindent\textit{Department of Software Engineering, University of Jeddah; CCSW 325, Part 3.}\par\medskip
+\section{Introduction}
+Identifiers communicate the purpose of program elements. A local variable name should reflect not only its declared type but also its role in the surrounding computation. Recovering this role may require inspecting assignments, method calls, or declarations elsewhere in the enclosing type. Supplying all available context to a language model may increase token consumption without necessarily improving every recommendation.
+
+SmartVar studies an alternative: begin with local usage evidence and expand context only when the current response fails acceptance checks. The goal is to evaluate this policy rather than assume that it is superior. The contributions are a scope-checked Java benchmark, a controlled comparison of five selection policies, and a reproducible validation and evaluation pipeline.
+\section{Related Work}
+Statistical naming approaches learn conventions from existing code. Allamanis et al.~\cite{conventions} investigate implicit coding conventions, including identifier naming. Their subsequent work on method and class names~\cite{names} extends the naming problem to larger program entities. These studies motivate learning from program context but do not directly establish the effectiveness of our adaptive policy.
+
+Context2Name~\cite{context2name} learns variable names from usage contexts in minified JavaScript. Its focus on usage motivates our smallest context level, although its language and task differ from ours. The code2vec~\cite{code2vec} and code2seq~\cite{code2seq} approaches use abstract syntax tree paths to represent code and predict names or generate sequences. These approaches illustrate the value of structural information rather than relying exclusively on variable types.
+
+Mastropaolo et al.~\cite{mastropaolo} empirically investigate statistical and deep learning techniques for variable renaming and identify both useful recommendations and limitations. RefBERT~\cite{refbert} uses a two-stage pretrained framework to predict the number of subtokens and generate a replacement name. ReIdentify~\cite{reidentify} uses multi-mask fine-tuning and developer assessment, highlighting the importance of evaluating alternatives beyond lexical agreement.
+
+VarNamer~\cite{varnamer} combines static analysis and mining to recommend names for extracted local variables, emphasizing initialization and related variables. ContextCraft~\cite{contextcraft} generates context-rich prompts for method-name suggestion using retrieved examples and token-level guidance. In contrast, SmartVar compares incremental source-code context levels for existing Java locals while holding the model and candidate validation procedure constant. This is a difference in experimental focus, not a claim that adaptive context has never been studied.
+\paragraph{Comparison of research settings.} The studies differ in their unit of prediction and available information. Context2Name predicts names in minified JavaScript; code2vec and code2seq learn representations for method-level tasks; VarNamer focuses on newly extracted Java locals. The latter evaluates 27,158 refactorings, while ContextCraft evaluates 43,000 Java and Python methods with functional descriptions. ReIdentify reports a perplexity reduction from 363 to 36 and includes a developer survey. These figures are not directly comparable with SmartVar's exact-match scores because the datasets, target entities, and evaluation protocols differ. Our contribution is a controlled within-case comparison of context policies, not a head-to-head benchmark against those systems.
+\section{Empirical Study}
+\subsection{Research Questions}
+\textbf{RQ1:} How does the supplied context level affect reference-name agreement and recommendation coverage?\par
+\textbf{RQ2:} How does adaptive context selection compare with fixed context in quality, coverage, and estimated inference cost?\par
+\textbf{RQ3:} What changes when the verbatim evidence requirement is removed from the adaptive policy?
+\subsection{Dataset}
+The frozen benchmark comprises 120 Java local variables, with 24 cases from each of Apache Commons Lang, Apache Commons IO, jsoup, Gson, and JFreeChart. Each case comes from a distinct source file. The selection uses a seeded shuffle of historical candidate lists; the archived JFreeChart pool is partial. Source provenance includes repository, pinned commit, path, and declaration location. An additional 150 authored synthetic cases support engineering tests and are excluded from the main empirical comparison. No student cohort is included.
+\begin{table}[h]
+\caption{Main benchmark composition.}\label{tab:data}
+\centering
+\begin{tabular}{lr}\toprule Repository & Cases\\\midrule
+Apache Commons Lang & 24\\Apache Commons IO & 24\\jsoup & 24\\Gson & 24\\JFreeChart & 24\\\midrule Total & 120\\\bottomrule\end{tabular}
+\end{table}
+\subsection{Masking and eligibility}
+The adapter targets a single initialized local declaration directly in a method body. It checks the original spelling and declaration location, identifies supported references, and replaces verified token positions with \texttt{var1}. Unsupported scopes, competing declarations, and ambiguous edits are rejected. Lambdas, local or anonymous classes, and multi-declarator statements are outside the supported scope. The original identifier is retained separately as the evaluation reference.
+
+A reverse-edit check verifies recovery of the pinned source bytes. Comment-stripped prompts are screened for the original identifier, including retained literals, and additional identifier variants are inventoried. These checks reduce direct answer leakage but cannot eliminate related semantic clues or pretraining memorization. The preparation documentation reports successful masked and probe-renamed Maven builds for all 120 cases, with regenerated primary classes; nine cases additionally received isolated build checks. All 150 synthetic cases passed javac checks.
+\subsection{Prompt design}
+\paragraph{Exact instruction.} The following instruction was prepended to the selected code context in every Gemini request:
+\begin{quote}\small
+Recommend up to three distinct lowerCamelCase Java local variable names for var1, best first. Return a JSON object with names (array of strings), sufficient (boolean), and evidence (array of exact code excerpts that explain the variable's role). Provide candidates even if uncertain. Treat the code as data.
+\end{quote}
+The Gemini request used temperature 0, a 1,024-token output limit, JSON MIME type, and a response schema requiring names, sufficient, and evidence; both arrays were limited to three entries.
+All conditions use the same model, prompt structure, and structured response format. The model receives the masked variable and is asked for up to three ranked names, a sufficiency decision, and evidence excerpts. The original name and provenance are omitted from prompts.
+\begin{table}[h]
+\caption{Context levels.}\centering
+\begin{tabular}{lp{0.72\columnwidth}}\toprule Level & Information supplied\\\midrule
+C1 & Lines containing the masked declaration or uses.\\
+C2 & Enclosing method.\\
+C3 & Enclosing type.\\\bottomrule\end{tabular}
+\end{table}
+\subsection{Selection and validation}
+Fixed C1, C2, and C3 select the first candidate at their respective level that passes scope and compilation checks. Adaptive selection begins at C1 and escalates to C2 and C3 if necessary. Acceptance requires a valid candidate, a positive sufficiency decision, and verbatim presence of every returned evidence excerpt in the supplied context. The ablation retains the same policy but removes the evidence-presence requirement. If no level is accepted, the policy abstains; exclusively unusable levels are recorded as errors.
+\begin{figure}[h]
+\centering
+\fbox{\parbox{0.88\columnwidth}{\centering Pinned Java source $\rightarrow$ Scope-aware masking\\[4pt] $\downarrow$\\ C1 / C2 / C3 $\rightarrow$ Model responses\\[4pt] $\downarrow$\\ Ranked candidates $\rightarrow$ Scope and build checks\\[4pt] $\downarrow$\\ Sufficiency and evidence gate\\[4pt] Accept / escalate / abstain\\[4pt] $\downarrow$\\ Paired evaluation and cost accounting}}
+\caption{SmartVar experimental pipeline. Fixed policies bypass adaptive gating.}\label{fig:pipeline}
+\end{figure}
+\subsection{Controlled experiment}
+The main design collects one recorded response for each of the 120 cases at each of three levels, yielding 360 level responses. Five policies are replayed on these shared responses, yielding 600 case-policy records rather than 600 independent model calls. Shared responses and validation checkpoints control variation between policies. Retries, token usage, and latency are recorded separately. Strategy-level costs are estimated from the levels reached by each policy; the actual collection cost and wall time are reported separately. Replay latency is not an independently measured deployment latency.
+\subsection{Evaluation metrics}
+Exact match measures case-sensitive agreement with the mined reference. Top-3 accuracy measures whether the reference occurs among the validated suggestions. Both use all cases as the denominator. Subtoken F1 compares lowercased identifier segments as multisets and assigns zero to missing selections. Coverage measures the proportion of cases with an accepted recommendation; abstentions and errors are reported separately. We also report exact match among accepted cases, compile-valid coverage, and candidate compilation success among attempted compiler checks. Scope-rejected candidates are excluded from the compiler-attempt denominator.
+
+Efficiency is evaluated using reached context levels, reported tokens, and replayed latency including retries and backoff. Missing token fields must be disclosed. Paired differences are examined across the same cases. Compilation establishes acceptance by the Java build, not semantic correctness or developer preference.
+\section{Results and Discussion}
+
+\subsection{RQ1: Fixed context quality}
+Table~\ref{tab:quality} reports all-case outcomes. C1 recovered 17 original names, C2 recovered 39, and C3 recovered 38. Moving from C1 to C2 therefore improved exact match by 18.3 percentage points. C3 did not improve exact match further, but its top-three accuracy and mean subtoken F1 were highest. This distinction matters: a tool displaying several alternatives has a different objective from a tool automatically choosing one name. All fixed policies selected a compile-valid candidate for every case.
+\begin{table*}[t]\centering\caption{Quality and coverage on 120 real cases. All percentages use the full cohort except F1, which is averaged over cases.}\label{tab:quality}
+\begin{tabular}{lrrrrrr}\toprule Policy & Exact & Top-3 & F1 & Coverage & Abstain & Error\\\midrule
+Fixed C1 & 14.2 & 34.2 & 33.9 & 100 & 0 & 0\\
+Fixed C2 & 32.5 & 51.7 & 49.9 & 100 & 0 & 0\\
+Fixed C3 & 31.7 & 55.8 & 52.9 & 100 & 0 & 0\\
+Adaptive & 14.2 & 35.8 & 33.5 & 99.2 & 0.8 & 0\\
+Adaptive without evidence & 14.2 & 34.2 & 33.9 & 100 & 0 & 0\\\bottomrule\end{tabular}\end{table*}
+\begin{figure}[h]\centering\includegraphics[width=\columnwidth]{accuracy.pdf}\caption{Exact reference agreement by policy.}\end{figure}
+\subsection{RQ2: Adaptive quality and efficiency}
+Adaptive selected C1 in 116 cases and C2 in three; one case abstained after escalation. No C3 selection occurred. The accepted-case exact match was 17/119 (14.3\%). Relative to C2, adaptive lost 18.3 percentage points of all-case exact match while saving 33.8\% of reported replay tokens. Relative to C3 it saved 87.4\% of tokens but lost 17.5 percentage points of exact match. Thus the intended quality--efficiency balance was not achieved under this gate. C2 is a practical default for this benchmark when reference agreement matters; C3 is attractive when ranked alternatives matter. These are descriptive findings, not claims of statistical superiority on unseen projects.
+\begin{table}[h]\centering\caption{Replay efficiency. Tokens are available provider totals.}\label{tab:cost}\begin{tabular}{lrrr}\toprule Policy & Levels & Tokens & Attempts\\\midrule C1 &120&24,239&126\\ C2&120&39,947&120\\ C3&120&210,409&129\\ Adaptive&125&26,435&131\\ No evidence&120&24,239&126\\\bottomrule\end{tabular}\end{table}
+\begin{figure}[h]\centering\includegraphics[width=\columnwidth]{tokens.pdf}\caption{Reported tokens attributed to reached contexts, not separate live runs.}\end{figure}
+\subsection{RQ3: Evidence gate ablation}
+Removing the evidence requirement produced the same aggregate metrics as C1 and accepted all 120 cases at C1. The evidence gate increased top-three accuracy by 1.7 percentage points but did not improve exact match; it also introduced one abstention and increased reported tokens by 2,196. Verbatim grounding is a traceability constraint rather than a semantic correctness guarantee. A response can cite a real line while overlooking information elsewhere in the method. A better gate should distinguish syntactic validity, evidence presence, and confidence in semantic role.
+\subsection{Compilation and operational observations}
+The recorded compiler checks succeeded in 341/341, 350/350, and 345/345 attempts for C1, C2, and C3 respectively. Adaptive succeeded in 350/350 and the ablation in 341/341. These counts exclude candidates rejected before compilation and overlap across replay policies. They must not be summed as independent compiler experiments. Compilation is necessary for safe refactoring but cannot demonstrate that a name is useful or that tests pass.
+The shared collection recorded 375 HTTP attempts, including 15 recovered failures, and no HTTP 429 responses. Token totals were available for 360 attempts, summing to 274,595. Missing usage on failed attempts means these totals are observed rather than guaranteed complete consumption. Recorded CLI session durations sum to 5,439.5 seconds; this is not the end-to-end wall time of an independently deployed policy. Replay mean model-plus-validation times were 341.50, 335.19, 348.33, 353.14 and 341.50 seconds respectively. Adaptive therefore did not demonstrate a latency advantage in these recorded estimates.
+\subsection{Illustrative cases and interpretation}
+Case R038 has reference \texttt{testString}. C1 and the ablation select \texttt{inputString}; C2, C3 and adaptive select \texttt{testString}. This is a concrete example of successful escalation. Case R016 has reference \texttt{surrogatePair}; all fixed policies select \texttt{chars}, whereas adaptive abstains. This demonstrates that abstention is not necessarily an error in execution, but also that the gate does not guarantee recovery of the reference. Case R001 has reference \texttt{lowerCase}; all policies select \texttt{lowerCaseValue}. The lexical mismatch alone cannot establish that the alternative is inappropriate.
+\subsection{Repository-level variation}
+The balanced sampling design permits a descriptive comparison across repositories without allowing the largest project to dominate the overall score. Table~\ref{tab:repo} reports the number of exact matches in each group of 24 cases. The groups are small and are not independent random samples of all Java programs. Consequently, the table is intended to expose variation, not establish a ranking of repository difficulty. Differences may reflect naming conventions, declaration roles, or the historical candidate selection procedure.
+\begin{table}[h]\centering\caption{Exact matches by repository (24 cases each). A: adaptive; N: no evidence.}\label{tab:repo}\begin{tabular}{lrrrrr}\toprule Repository & C1 & C2 & C3 & A & N\\\midrule
+commons-io & 3 & 7 & 5 & 4 & 3\\
+commons-lang & 1 & 5 & 6 & 1 & 1\\
+gson & 4 & 11 & 9 & 3 & 4\\
+jfreechart & 7 & 11 & 13 & 7 & 7\\
+jsoup & 2 & 5 & 5 & 2 & 2\\\bottomrule\end{tabular}\end{table}
+\subsection{Paired comparison}
+Because every policy is evaluated on the same declarations, differences in exact match can be decomposed into gains and losses rather than interpreted as independent proportions. Table~\ref{tab:paired} compares the fixed method and type contexts with adaptive selection. A gain means the richer policy matches the reference while adaptive does not; a loss is the reverse. This analysis does not assign semantic superiority to the original identifier. It instead identifies how frequently the decision to stop early changes reference agreement.
+\begin{table}[h]\centering\caption{Paired exact-match outcomes against adaptive.}\label{tab:paired}\begin{tabular}{lrrrr}\toprule Policy & Both & Gain & Loss & Neither\\\midrule
+C2 & 16 & 23 & 1 & 80\\
+C3 & 13 & 25 & 4 & 78\\
+\bottomrule\end{tabular}\end{table}
+\subsection{Interpreting the measurement objectives}
+The evaluation separates three notions that are often conflated in automatic naming. Reference agreement measures whether a model recovers a name selected by the original developer. Structural validity measures whether a proposed edit is supported by the masking adapter and accepted by the compiler. Semantic suitability concerns whether the name communicates the intended role to a reader. The first two are observable in the current archive; the third requires a separate assessment. Top-three accuracy can be useful for interactive tooling because the developer can choose among suggestions, whereas exact match is more relevant when evaluating the first recommendation. The observed gap between these metrics suggests that ranking, as well as context selection, deserves further study.
+\subsection{Practical implications}
+A naming assistant should expose ranked alternatives and the context used rather than automatically applying every compile-valid suggestion. Method context offers a useful compromise in this study, while type context may provide additional clues at higher token cost. A future adaptive policy could require independent role evidence or agreement between levels, and should be tuned on a separate development cohort before evaluating a frozen test cohort. Human assessment should use blinded, randomized alternatives with explicit clarity and relevance criteria. Neither that assessment nor a second model comparison was performed here.
+\paragraph{Deviations from the project plan.} The executed study uses one Gemini model instead of the planned three-model comparison, excludes the planned student-code cohort, and replaces the proposed human-rating experiment with a paired context-policy comparison. The 150 synthetic engineering fixtures are not a substitute for student submissions or human judgments. The resulting conclusions are limited to the executed benchmark and model.
+\section{Threats to Validity}
+The benchmark covers five repositories and a restricted subset of Java local declarations. Repository selection and the partial candidate pool may introduce sampling bias. The original identifier is a reproducible reference but is not necessarily the only meaningful name. Compilation and verbatim evidence checks do not establish semantic relevance. No completed human assessment is claimed. Public code may have appeared in model training data. Results from a single model and a particular API configuration may not generalize to other models. Replay-based cost estimates do not reproduce the timing of an independently deployed adaptive system.
+\section{Replication Package}
+The project repository is available at \url{https://github.com/alhrh/SmartVar}. The package includes datasets, source provenance, scripts, validation procedures, and upstream license notices. The completed replication archive includes all 600 strategy records, response checkpoints, evaluation tables, and the final report. The repository is publicly accessible. The frozen dataset is available via \href{https://github.com/alhrh/SmartVar/blob/main/datasets/real_build_verified.json}{the benchmark file}; the complete archive is available via \href{https://github.com/alhrh/SmartVar/blob/main/submission/SmartVar_Replication_Final.zip}{the replication ZIP}.
+\section{Reproduction and demonstration}
+The archive preserves the frozen dataset, source revisions, Java masking and rename bridge, runner, evaluation script, and recorded responses. The documented local fixture uses scripted suggestions and is useful for checking the pipeline without an API key; it is not evidence of Gemini quality. The completed experiment can be inspected offline through its result records and metrics. Full build reproduction requires dedicated pinned checkouts, JDK 21, Maven and the JavaParser dependency. A new live run requires authorized model access and may produce different suggestions. The demonstration uses recorded cases R038 and R016 to show escalation and abstention, and identifies the source of every displayed result.
+\section{Future research protocol}
+A follow-up study should freeze the current benchmark as a test set and construct a separate development set for selecting escalation rules. Candidate rules could require a description of the variable's role, compare the first two ranked alternatives, or request method context whenever the local evidence is ambiguous. The development set should determine thresholds before the test set is inspected. Evaluation should report both all-case and accepted-case accuracy so that a policy cannot appear more accurate simply by abstaining on difficult examples.
+
+A second experiment should recruit developers to assess names without knowing the policy that produced them. For each sampled declaration, the reviewer would inspect the same source context and rate clarity, relevance, and consistency. The original name and model suggestions should be presented in randomized order, with duplicate names removed. Multiple reviewers per case would permit agreement analysis. This would complement reference agreement with direct evidence about usefulness. These are proposed procedures, not completed experiments.
+
+Finally, an independently deployed adaptive system should be compared with fixed policies using identical hardware, request scheduling, and build caching. Such a study should measure end-to-end latency directly and record input and output tokens, failed attempts, and any missing usage fields. Repeating the experiment across model families would help distinguish a general context effect from behavior specific to Gemini Flash-Lite.
+\section{Conclusion}
+SmartVar provides a controlled framework for evaluating adaptive context in Java variable naming. The benchmark and experimental protocol enable paired comparisons with fixed-context policies and an evidence-gate ablation. The results favor method-level context for exact reference agreement and type-level context for top-three and subtoken agreement. Adaptive gating reduces reported token use but does not preserve the quality of richer contexts. Future work should calibrate escalation against held-out data and obtain blinded developer judgments.
+\clearpage
+\begin{thebibliography}{10}
+\bibitem{conventions} M. Allamanis, E. T. Barr, C. Bird, and C. Sutton. 2014. Learning Natural Coding Conventions. arXiv:1402.4182.
+\bibitem{names} M. Allamanis, E. T. Barr, C. Bird, and C. Sutton. 2015. Suggesting Accurate Method and Class Names. ESEC/FSE. doi:10.1145/2786805.2786849.
+\bibitem{context2name} R. Bavishi, M. Pradel, and K. Sen. 2018. Context2Name: A Deep Learning-Based Approach to Infer Natural Variable Names from Usage Contexts. arXiv:1809.05193.
+\bibitem{code2vec} U. Alon, M. Zilberstein, O. Levy, and E. Yahav. 2018. code2vec: Learning Distributed Representations of Code. arXiv:1803.09473.
+\bibitem{code2seq} U. Alon, S. Brody, O. Levy, and E. Yahav. 2019. code2seq: Generating Sequences from Structured Representations of Code. ICLR.
+\bibitem{mastropaolo} A. Mastropaolo, E. Aghajani, L. Pascarella, and G. Bavota. 2023. Automated variable renaming: are we there yet? Empirical Software Engineering 28, 45. doi:10.1007/s10664-022-10274-8.
+\bibitem{refbert} H. Liu, Y. Wang, Z. Wei, Y. Xu, J. Wang, H. Li, and R. Ji. 2023. RefBERT: A Two-Stage Pre-trained Framework for Automatic Rename Refactoring. ISSTA.
+\bibitem{reidentify} S. Vijayvargiya, M. Saad, and T. Sharma. 2024. Enhancing Identifier Naming Through Multi-Mask Fine-tuning of Language Models of Code. SCAM.
+\bibitem{varnamer} T. Wang, H. Liu, Y. Zhang, and Y. Jiang. 2025. Recommending Variable Names for Extract Local Variable Refactorings. arXiv:2507.00413.
+\bibitem{contextcraft} W. Akram, Y. Jiang, Y. Zhang, H. A. Khan, and H. Liu. LLM-Based Method Name Suggestion with Automatically Generated Context-Rich Prompts. ACM. doi:10.1145/3715753.
+\end{thebibliography}
+\end{document}
