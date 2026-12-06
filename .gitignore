@@ -1,0 +1,31 @@
+# Local runtime and experiment outputs
+/.smartvar/
+/results/
+/backups/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Binary and build artifacts
+*.class
+*.jar
+*.zip
+target/
+*.log
+*.tmp
+
+# Local credentials and settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+credentials.json
+secrets.json
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "R001",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/time/FastDateParser.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/time/FastDateParser.java#L128",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R002",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/Strings.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/Strings.java#L152",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R003",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/WordUtils.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/WordUtils.java#L377",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R004",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java#L630",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R005",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/math/Fraction.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/math/Fraction.java#L133",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R006",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java#L106",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R007",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java#L144",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R008",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java#L425",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R009",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/concurrent/LazyInitializer.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/concurrent/LazyInitializer.java#L145",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R010",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/StrTokenizer.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/StrTokenizer.java#L474",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R011",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/reflect/InheritanceUtils.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/reflect/InheritanceUtils.java#L44",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R012",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java#L631",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R013",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/AnnotationUtils.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/AnnotationUtils.java#L294",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R014",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/reflect/TypeLiteral.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/reflect/TypeLiteral.java#L106",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R015",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/CharSequenceUtils.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/CharSequenceUtils.java#L333",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R016",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java#L119",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R017",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java#L261",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R018",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/tuple/MutablePair.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/tuple/MutablePair.java#L190",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R019",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java#L394",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R020",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/CachedRandomBits.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/CachedRandomBits.java#L108",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R021",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/CharRange.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/CharRange.java#L428",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R022",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/time/Instants.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/time/Instants.java#L48",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R023",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java#L108",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R024",
+    "repo": "commons-lang",
+    "path": "src/main/java/org/apache/commons/lang3/time/AbstractFormatCache.java",
+    "source": "https://github.com/apache/commons-lang/blob/6586fbf3b469afe2092605cb154371dbf795b5e7/src/main/java/org/apache/commons/lang3/time/AbstractFormatCache.java#L66",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R025",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/file/attribute/FileTimes.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/file/attribute/FileTimes.java#L199",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R026",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/ReadAheadInputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/ReadAheadInputStream.java#L545",
+    "upstream_header": "/*\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *     https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R027",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/file/AccumulatorPathVisitor.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/file/AccumulatorPathVisitor.java#L219",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R028",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/output/FileWriterWithEncoding.java#L204",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R029",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/output/AbstractByteArrayOutputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/output/AbstractByteArrayOutputStream.java#L395",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R030",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/file/DeletingPathVisitor.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/file/DeletingPathVisitor.java#L134",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R031",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/SequenceReader.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/SequenceReader.java#L137",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R032",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/comparator/CompositeFileComparator.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/comparator/CompositeFileComparator.java#L101",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R033",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/output/ChunkedOutputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/output/ChunkedOutputStream.java#L179",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R034",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/ThrottledInputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/ThrottledInputStream.java#L162",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R035",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/FileSystem.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/FileSystem.java#L140",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R036",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/UnixLineEndingInputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/UnixLineEndingInputStream.java#L65",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R037",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/RandomAccessFileInputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/RandomAccessFileInputStream.java#L249",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R038",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/output/WriterOutputStream.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/output/WriterOutputStream.java#L208",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R039",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/channels/CloseShieldChannel.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/channels/CloseShieldChannel.java#L68",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R040",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/IOCase.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/IOCase.java#L157",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R041",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/RandomAccessFiles.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/RandomAccessFiles.java#L50",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R042",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/input/BoundedReader.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/input/BoundedReader.java#L155",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one\n * or more contributor license agreements.  See the NOTICE file\n * distributed with this work for additional information\n * regarding copyright ownership.  The ASF licenses this file\n * to you under the Apache License, Version 2.0 (the\n * \"License\"); you may not use this file except in compliance\n * with the License.  You may obtain a copy of the License at\n *\n *    https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing,\n * software distributed under the License is distributed on an\n * \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY\n * KIND, either express or implied.  See the License for the\n * specific language governing permissions and limitations\n * under the License.\n */"
+  },
+  {
+    "id": "R043",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/LineIterator.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/LineIterator.java#L171",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R044",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/ByteOrderMark.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/ByteOrderMark.java#L189",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R045",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/monitor/FileAlterationObserver.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/monitor/FileAlterationObserver.java#L409",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R046",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/RandomAccessFileMode.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/RandomAccessFileMode.java#L95",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R047",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/file/TempFiles.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/file/TempFiles.java#L278",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R048",
+    "repo": "commons-io",
+    "path": "src/main/java/org/apache/commons/io/output/ChunkedWriter.java",
+    "source": "https://github.com/apache/commons-io/blob/51360218136749b895c8b0eed696a39d5ecf4f65/src/main/java/org/apache/commons/io/output/ChunkedWriter.java#L81",
+    "upstream_header": "/*\n * Licensed to the Apache Software Foundation (ASF) under one or more\n * contributor license agreements.  See the NOTICE file distributed with\n * this work for additional information regarding copyright ownership.\n * The ASF licenses this file to You under the Apache License, Version 2.0\n * (the \"License\"); you may not use this file except in compliance with\n * the License.  You may obtain a copy of the License at\n *\n *      https://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R049",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/Range.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/Range.java#L386",
+    "upstream_header": ""
+  },
+  {
+    "id": "R050",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/Entities.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/Entities.java#L201",
+    "upstream_header": ""
+  },
+  {
+    "id": "R051",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/parser/Tokeniser.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/parser/Tokeniser.java#L436",
+    "upstream_header": ""
+  },
+  {
+    "id": "R052",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/select/QueryParser.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/select/QueryParser.java#L487",
+    "upstream_header": ""
+  },
+  {
+    "id": "R053",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/safety/Cleaner.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/safety/Cleaner.java#L190",
+    "upstream_header": ""
+  },
+  {
+    "id": "R054",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/parser/XmlTreeBuilder.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/parser/XmlTreeBuilder.java#L176",
+    "upstream_header": ""
+  },
+  {
+    "id": "R055",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/NodeUtils.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/NodeUtils.java#L50",
+    "upstream_header": ""
+  },
+  {
+    "id": "R056",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/Printer.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/Printer.java#L161",
+    "upstream_header": ""
+  },
+  {
+    "id": "R057",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/Attributes.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/Attributes.java#L68",
+    "upstream_header": ""
+  },
+  {
+    "id": "R058",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/select/Evaluator.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/select/Evaluator.java#L868",
+    "upstream_header": ""
+  },
+  {
+    "id": "R059",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/examples/ListLinks.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/examples/ListLinks.java#L25",
+    "upstream_header": ""
+  },
+  {
+    "id": "R060",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/internal/Normalizer.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/internal/Normalizer.java#L24",
+    "upstream_header": ""
+  },
+  {
+    "id": "R061",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/parser/Token.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/parser/Token.java#L559",
+    "upstream_header": ""
+  },
+  {
+    "id": "R062",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/parser/TokenQueue.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/parser/TokenQueue.java#L235",
+    "upstream_header": ""
+  },
+  {
+    "id": "R063",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/internal/StringUtil.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/internal/StringUtil.java#L315",
+    "upstream_header": ""
+  },
+  {
+    "id": "R064",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/internal/LineMap.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/internal/LineMap.java#L45",
+    "upstream_header": ""
+  },
+  {
+    "id": "R065",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/helper/HttpConnection.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/helper/HttpConnection.java#L470",
+    "upstream_header": ""
+  },
+  {
+    "id": "R066",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/parser/CharacterReader.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/parser/CharacterReader.java#L507",
+    "upstream_header": ""
+  },
+  {
+    "id": "R067",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/select/Selector.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/select/Selector.java#L368",
+    "upstream_header": ""
+  },
+  {
+    "id": "R068",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/internal/SimpleBufferedInput.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/internal/SimpleBufferedInput.java#L158",
+    "upstream_header": ""
+  },
+  {
+    "id": "R069",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/FormElement.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/FormElement.java#L106",
+    "upstream_header": ""
+  },
+  {
+    "id": "R070",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/select/StructuralEvaluator.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/select/StructuralEvaluator.java#L278",
+    "upstream_header": ""
+  },
+  {
+    "id": "R071",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/safety/Safelist.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/safety/Safelist.java#L686",
+    "upstream_header": ""
+  },
+  {
+    "id": "R072",
+    "repo": "jsoup",
+    "path": "src/main/java/org/jsoup/nodes/Attribute.java",
+    "source": "https://github.com/jhy/jsoup/blob/d90d57521d931db7bf7ee464a4c0a1a9293db088/src/main/java/org/jsoup/nodes/Attribute.java#L107",
+    "upstream_header": ""
+  },
+  {
+    "id": "R073",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/Streams.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/Streams.java#L44",
+    "upstream_header": "/*\n * Copyright (C) 2010 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R074",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/reflect/TypeToken.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/reflect/TypeToken.java#L96",
+    "upstream_header": "/*\n * Copyright (C) 2008 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R075",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/LinkedTreeMap.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/LinkedTreeMap.java#L144",
+    "upstream_header": "/*\n * Copyright (C) 2010 The Android Open Source Project\n * Copyright (C) 2012 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R076",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/ArrayTypeAdapter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/ArrayTypeAdapter.java#L51",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R077",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/NumberLimits.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/NumberLimits.java#L23",
+    "upstream_header": ""
+  },
+  {
+    "id": "R078",
+    "repo": "gson",
+    "path": "extras/src/main/java/com/google/gson/typeadapters/PostConstructAdapterFactory.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/extras/src/main/java/com/google/gson/typeadapters/PostConstructAdapterFactory.java#L59",
+    "upstream_header": "/*\n * Copyright (C) 2016 Gson Authors\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R079",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/JsonTreeWriter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/JsonTreeWriter.java#L104",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R080",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/JsonTreeReader.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/JsonTreeReader.java#L84",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R081",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/UnsafeAllocator.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/UnsafeAllocator.java#L39",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R082",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/util/ISO8601Utils.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/util/ISO8601Utils.java#L394",
+    "upstream_header": "/*\n * Copyright (C) 2015 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R083",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/ConstructorConstructor.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/ConstructorConstructor.java#L110",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R084",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/JsonElementTypeAdapter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/JsonElementTypeAdapter.java#L109",
+    "upstream_header": "/*\n * Copyright (C) 2024 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R085",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/TypeAdapterRuntimeTypeWrapper.java#L108",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R086",
+    "repo": "gson",
+    "path": "metrics/src/main/java/com/google/gson/metrics/BagOfPrimitives.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/metrics/src/main/java/com/google/gson/metrics/BagOfPrimitives.java#L66",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R087",
+    "repo": "gson",
+    "path": "proto/src/main/java/com/google/gson/protobuf/StructTypeAdapter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/proto/src/main/java/com/google/gson/protobuf/StructTypeAdapter.java#L89",
+    "upstream_header": "/*\n * Copyright (C) 2026 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R088",
+    "repo": "gson",
+    "path": "proto/src/main/java/com/google/gson/protobuf/LegacyProtoTypeAdapterFactory.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/proto/src/main/java/com/google/gson/protobuf/LegacyProtoTypeAdapterFactory.java#L681",
+    "upstream_header": "/*\n * Copyright (C) 2026 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R089",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java#L137",
+    "upstream_header": "/*\n * Copyright (C) 2021 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R090",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/EnumTypeAdapter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/EnumTypeAdapter.java#L40",
+    "upstream_header": "/*\n * Copyright (C) 2024 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R091",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/GsonTypes.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/GsonTypes.java#L334",
+    "upstream_header": "/*\n * Copyright (C) 2008 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R092",
+    "repo": "gson",
+    "path": "metrics/src/main/java/com/google/gson/metrics/ParseBenchmark.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/metrics/src/main/java/com/google/gson/metrics/ParseBenchmark.java#L389",
+    "upstream_header": "/*\n * Copyright (C) 2011 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R093",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/DefaultDateTypeAdapter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/DefaultDateTypeAdapter.java#L190",
+    "upstream_header": "/*\n * Copyright (C) 2008 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R094",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/stream/JsonWriter.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/stream/JsonWriter.java#L808",
+    "upstream_header": "/*\n * Copyright (C) 2010 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R095",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/internal/bind/JsonAdapterAnnotationTypeAdapterFactory.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/internal/bind/JsonAdapterAnnotationTypeAdapterFactory.java#L204",
+    "upstream_header": "/*\n * Copyright (C) 2014 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n *      http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R096",
+    "repo": "gson",
+    "path": "gson/src/main/java/com/google/gson/FieldNamingPolicy.java",
+    "source": "https://github.com/google/gson/blob/e5ab9264f801b68c775091be52fe76fd5b5f7511/gson/src/main/java/com/google/gson/FieldNamingPolicy.java#L180",
+    "upstream_header": "/*\n * Copyright (C) 2008 Google Inc.\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n */"
+  },
+  {
+    "id": "R097",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/entity/CategoryLabelEntity.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/entity/CategoryLabelEntity.java#L93",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates.\n * Other names may be trademarks of their respective owners.]\n *\n * ------------------------\n * CategoryLabelEntity.java\n * ------------------------\n * (C) Copyright 2006-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   -;\n *\n */"
+  },
+  {
+    "id": "R098",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/AxisSpace.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/AxisSpace.java#L324",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * --------------\r\n * AxisSpace.java\r\n * --------------\r\n * (C) Copyright 2003-present, by David Gilbert and Contributors.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R099",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/labels/AbstractCategoryItemLabelGenerator.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/labels/AbstractCategoryItemLabelGenerator.java#L229",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------------------------------\r\n * AbstractCategoryItemLabelGenerator.java\r\n * ---------------------------------------\r\n * (C) Copyright 2005-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R100",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/entity/AxisEntity.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/entity/AxisEntity.java#L140",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ----------------\n * AxisEntity.java\n * ----------------\n * (C) Copyright 2009-present, by David Gilbert and Contributors.\n *\n * Original Author:  Peter Kolb;\n * Contributor(s):   David Gilbert;\n *\n */"
+  },
+  {
+    "id": "R101",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/labels/StandardXYToolTipGenerator.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/labels/StandardXYToolTipGenerator.java#L193",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * -------------------------------\r\n * StandardXYToolTipGenerator.java\r\n * -------------------------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R102",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/annotations/XYPolygonAnnotation.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/annotations/XYPolygonAnnotation.java#L295",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ------------------------\n * XYPolygonAnnotation.java\n * ------------------------\n * (C) Copyright 2005-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   Peter Kolb (patch 2809117);\n *\n */"
+  },
+  {
+    "id": "R103",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/ModuloAxis.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/ModuloAxis.java#L414",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------\r\n * ModuloAxis.java\r\n * ---------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R104",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/ChartUtils.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/ChartUtils.java#L211",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------\r\n * ChartUtils.java\r\n * ---------------\r\n * (C) Copyright 2001-present, by David Gilbert and Contributors.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   Wolfgang Irler;\r\n *                   Richard Atkinson;\r\n *                   Xavier Poinsard;\r\n *\r\n */"
+  },
+  {
+    "id": "R105",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/date/SpreadsheetDate.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/date/SpreadsheetDate.java#L408",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * --------------------\n * SpreadsheetDate.java\n * --------------------\n * (C) Copyright 2006-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   -;\n *\n */"
+  },
+  {
+    "id": "R106",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/annotations/CategoryTextAnnotation.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/annotations/CategoryTextAnnotation.java#L226",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ---------------------------\n * CategoryTextAnnotation.java\n * ---------------------------\n * (C) Copyright 2003-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   Peter Kolb (patch 2809117);\n *\n */"
+  },
+  {
+    "id": "R107",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/annotations/TextAnnotation.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/annotations/TextAnnotation.java#L313",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * -------------------\n * TextAnnotation.java\n * -------------------\n * (C) Copyright 2002-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   Peter Kolb (patch 2809117);\n *                   Martin Hoeller;\n * \n */"
+  },
+  {
+    "id": "R108",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/NumberAxis.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/NumberAxis.java#L825",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------\r\n * NumberAxis.java\r\n * ---------------\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   Laurence Vanhelsuwe;\r\n *                   Peter Kolb (patches 1934255 and 2603321);\r\n * \r\n */"
+  },
+  {
+    "id": "R109",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/labels/StandardXYSeriesLabelGenerator.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/labels/StandardXYSeriesLabelGenerator.java#L146",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * -----------------------------------\r\n * StandardXYSeriesLabelGenerator.java\r\n * -----------------------------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R110",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/internal/ShapeUtils.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/internal/ShapeUtils.java#L213",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ---------------\n * ShapeUtils.java\n * ---------------\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributors:     -;\n */"
+  },
+  {
+    "id": "R111",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/QuarterDateFormat.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/QuarterDateFormat.java#L144",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ----------------------\r\n * QuarterDateFormat.java\r\n * ----------------------\r\n * (C) Copyright 2005-present, by David Gilbert and Contributors.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R112",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/plot/CategoryMarker.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/plot/CategoryMarker.java#L167",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * -------------------\r\n * CategoryMarker.java\r\n * -------------------\r\n * (C) Copyright 2005-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   Nicolas Brodu;\r\n *\r\n */"
+  },
+  {
+    "id": "R113",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/block/ColorBlock.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/block/ColorBlock.java#L159",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------\r\n * ColorBlock.java\r\n * ---------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R114",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/annotations/XYTextAnnotation.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/annotations/XYTextAnnotation.java#L538",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ---------------------\n * XYTextAnnotation.java\n * ---------------------\n * (C) Copyright 2002-present, by David Gilbert and Contributors.\n *\n * Original Author:  David Gilbert;\n * Contributor(s):   Peter Kolb (patch 2809117);\n *\n */"
+  },
+  {
+    "id": "R115",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/labels/IntervalCategoryToolTipGenerator.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/labels/IntervalCategoryToolTipGenerator.java#L103",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * -------------------------------------\r\n * IntervalCategoryToolTipGenerator.java\r\n * -------------------------------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R116",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/entity/PieSectionEntity.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/entity/PieSectionEntity.java#L220",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------------\r\n * PieSectionEntity.java\r\n * ---------------------\r\n * (C) Copyright 2002-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   Richard Atkinson;\r\n *                   Christian W. Zuckschwerdt;\r\n *\r\n */"
+  },
+  {
+    "id": "R117",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/block/BorderArrangement.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/block/BorderArrangement.java#L210",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ----------------------\r\n * BorderArrangement.java\r\n * ----------------------\r\n * (C) Copyright 2004-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R118",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/NumberTickUnit.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/NumberTickUnit.java#L146",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * -------------------\r\n * NumberTickUnit.java\r\n * -------------------\r\n * (C) Copyright 2001-present, by David Gilbert.\r\n *\r\n * Original Author:  David Gilbert;\r\n * Contributor(s):   -;\r\n *\r\n */"
+  },
+  {
+    "id": "R119",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/annotations/XYShapeAnnotation.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/annotations/XYShapeAnnotation.java#L243",
+    "upstream_header": "/* ======================================================\n * JFreeChart : a chart library for the Java(tm) platform\n * ======================================================\n *\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\n *\n * Project Info:  https://www.jfree.org/jfreechart/index.html\n *\n * This library is free software; you can redistribute it and/or modify it\n * under the terms of the GNU Lesser General Public License as published by\n * the Free Software Foundation; either version 2.1 of the License, or\n * (at your option) any later version.\n *\n * This library is distributed in the hope that it will be useful, but\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\n * License for more details.\n *\n * You should have received a copy of the GNU Lesser General Public\n * License along with this library; if not, write to the Free Software\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\n * USA.\n *\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \n * Other names may be trademarks of their respective owners.]\n *\n * ----------------------\n * XYShapeAnnotation.java\n * ----------------------\n * (C) Copyright 2003-2021, by Ondax, Inc. and Contributors.\n *\n * Original Author:  Greg Steckman (for Ondax, Inc.);\n * Contributor(s):   David Gilbert;\n *                   Peter Kolb (patch 2809117);\n *\n */"
+  },
+  {
+    "id": "R120",
+    "repo": "jfreechart",
+    "path": "src/main/java/org/jfree/chart/axis/SymbolAxis.java",
+    "source": "https://github.com/jfree/jfreechart/blob/98d9c90b6e0a1e553a506497daaf64a5704a4413/src/main/java/org/jfree/chart/axis/SymbolAxis.java#L286",
+    "upstream_header": "/* ======================================================\r\n * JFreeChart : a chart library for the Java(tm) platform\r\n * ======================================================\r\n *\r\n * (C) Copyright 2000-present, by David Gilbert and Contributors.\r\n *\r\n * Project Info:  https://www.jfree.org/jfreechart/index.html\r\n *\r\n * This library is free software; you can redistribute it and/or modify it\r\n * under the terms of the GNU Lesser General Public License as published by\r\n * the Free Software Foundation; either version 2.1 of the License, or\r\n * (at your option) any later version.\r\n *\r\n * This library is distributed in the hope that it will be useful, but\r\n * WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY\r\n * or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public\r\n * License for more details.\r\n *\r\n * You should have received a copy of the GNU Lesser General Public\r\n * License along with this library; if not, write to the Free Software\r\n * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301,\r\n * USA.\r\n *\r\n * [Oracle and Java are registered trademarks of Oracle and/or its affiliates. \r\n * Other names may be trademarks of their respective owners.]\r\n *\r\n * ---------------\r\n * SymbolAxis.java\r\n * ---------------\r\n * (C) Copyright 2002-present, by Anthony Boulestreau and Contributors.\r\n *\r\n * Original Author:  Anthony Boulestreau;\r\n * Contributor(s):   David Gilbert;\r\n *\r\n */"
+  }
+]
