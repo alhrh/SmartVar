@@ -25,3 +25,7 @@ python evaluate.py results/demo --out results/demo-evaluation
 The fixture uses scripted answers to exercise the software. Follow the [replication runbook](docs/REPLICATION.md) to regenerate upstream sources and local compilation receipts before starting a real run. The [methods](docs/METHODS.md) describe metrics and the paired replay design. The [no-charge runbook](docs/NO_CHARGE_EXPERIMENT.md) describes secure local Gemini credential entry.
 
 See [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses and source attribution that apply to the extracted context excerpts.
+
+## Final submission
+
+The [submission folder](submission/README.md) contains the completed report, presentation, offline demo, results, and corrected replication package.
