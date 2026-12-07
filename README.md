@@ -28,4 +28,4 @@ See [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses and source at
 
 ## Final submission
 
-The [submission folder](submission/README.md) contains the completed report, presentation, offline demo, results, and corrected replication package.
+The [submission folder](submission/README.md) contains the completed report, presentation, offline demo ([HTML](submission/SmartVar_Demo.html) and [PDF](submission/SmartVar_Demo.pdf)), results, and corrected replication package.

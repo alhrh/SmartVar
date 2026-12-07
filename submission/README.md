@@ -4,7 +4,7 @@ The completed experiment contains 120 cases, 360 Gemini responses, 360 context v
 
 - [Reviewed research report PDF](SmartVar_Research_Report.pdf) and [LaTeX source](main.tex)
 - [Presentation PowerPoint](SmartVar_Presentation.pptx) and [presentation PDF](SmartVar_Presentation.pdf)
-- [Offline demo](SmartVar_Demo.html)
+- [Offline demo HTML](SmartVar_Demo.html) and [demo PDF](SmartVar_Demo.pdf)
 - [Overleaf sources and charts](Overleaf_Update.zip)
 - [Full strategy records](results/results.json), [CSV metrics](results/evaluation/metrics.csv), [JSON metrics](results/evaluation/metrics.json), and [chart](results/evaluation/chart.html)
 - [Corrected replication package](SmartVar_Replication_Final.zip) and [file checksums](SHA256SUMS.txt)
